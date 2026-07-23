@@ -37,10 +37,11 @@ function requireAuth(req, res, next) {
 }
 
 // Demo server
+const PORT = process.env.PORT || 3000;
 register('demo', 'password123');
 http.createServer((req, res) => {
   requireAuth(req, res, () => {
     res.writeHead(200, { 'Content-Type': 'application/json' });
     res.end(JSON.stringify({ message: 'You are authenticated!' }));
   });
-}).listen(3000, () => console.log('Listening on http://localhost:3000'));
+}).listen(PORT, () => console.log(`Listening on http://localhost:${PORT}`));
