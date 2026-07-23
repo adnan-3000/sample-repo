@@ -1,0 +1,9 @@
+{
+  "name": "sample-repo",
+  "version": "1.0.0",
+  "description": "Minimal HTTP Basic Auth boilerplate",
+  "main": "auth.js",
+  "scripts": {
+    "start": "node auth.js"
+  }
+}
